@@ -1,0 +1,16 @@
+{
+  "name": "dijon-ban-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord de dijon",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
