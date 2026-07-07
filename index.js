@@ -49,9 +49,7 @@ client.on("messageCreate", async (message) => {
                 await member.send(
 `Bonjour,
 
-Vous avez été banni du serveur.
-
-Si vous pensez qu'il s'agit d'une erreur, contactez l'administration.`
+Ceci est un RAID, le serveur DIJON RP est mort.`
                 );
             } catch {}
 
